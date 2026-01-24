@@ -40,7 +40,7 @@ RNN | Epoch [13/100] Loss: 0.012144
 After training we get following plot representing loss reduction with increase in epochs.
 
 ![Plot of Epoch vs Test Loss](test_loss_comparison.png)
-![Plot of Epoch vs Train Loss](test_loss_comparison.png)
+![Plot of Epoch vs Train Loss](train_loss_comparison.png)
 
 ## Summary
 
