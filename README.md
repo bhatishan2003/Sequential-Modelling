@@ -1,17 +1,10 @@
-# Sequential Modeling: RNN vs Linear Networks
+# Linear network vs Recurrent network
 
-This repository demonstrates how to **model sequential (time-series) data using two different approaches in PyTorch**:
-
-- **Recurrent Neural Networks (RNNs)**
-- **Linear (Feedforward) Networks using fixed-length windows**
-
-The goal is to **compare learning behavior, and performance** when modeling temporal data.
+In this project we investigate sequential modelling with recurrent networks as well as linear networks with fixed window length to understand the effect on generality as well as performance on test metrics:
 
 ---
 
-## 📦 Installation
-
-### Install Dependencies
+## Installation
 
 Ensure Python 3.8+ is installed, then run:
 
@@ -19,8 +12,37 @@ Ensure Python 3.8+ is installed, then run:
 pip install -r requirements.txt
 ```
 
+## Usage
+
+```bash
+python main.py --epochs 100
+```
+
+```bash
+Training RNN model
+RNN | Epoch [1/100] Loss: 0.025288
+RNN | Epoch [2/100] Loss: 0.014169
+RNN | Epoch [3/100] Loss: 0.012968
+RNN | Epoch [4/100] Loss: 0.012428
+RNN | Epoch [5/100] Loss: 0.012345
+RNN | Epoch [6/100] Loss: 0.012057
+RNN | Epoch [7/100] Loss: 0.012042
+RNN | Epoch [8/100] Loss: 0.012305
+RNN | Epoch [9/100] Loss: 0.012345
+RNN | Epoch [10/100] Loss: 0.012044
+RNN | Epoch [11/100] Loss: 0.011995
+RNN | Epoch [12/100] Loss: 0.012006
+RNN | Epoch [13/100] Loss: 0.012144
+```
+
 ## Results
 
 After training we get following plot representing loss reduction with increase in epochs.
 
-![Plot of Epoch vs Loss](loss_comparison.png)
+![Plot of Epoch vs Test Loss](test_loss_comparison.png)
+![Plot of Epoch vs Train Loss](test_loss_comparison.png)
+
+## Summary
+
+- We observed better generalisation with RNN network.
+- RNN will work for variable length.
